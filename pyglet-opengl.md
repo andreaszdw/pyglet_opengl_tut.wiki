@@ -55,3 +55,4 @@ if __name__ == '__main__':
 
 This is the output:
 
+![output window](https://github.com/andreaszdw/pyglet_opengl_tut/blob/main/images_wiki/hello_window_output.png)
