@@ -1,3 +1,11 @@
+First install python from [python homepage](python.org).
+
+Next install pyglet via pip: `pip install pyglet`
+
+Get the source code from [Source code on github](https://github.com/andreaszdw/pyglet_opengl_tut/blob/main/hello_window.py)
+
+This is the source code:
+
 ```python
 #!/usr/bin/env python
 
@@ -44,3 +52,6 @@ if __name__ == '__main__':
     window = HelloWindow()
     pyglet.app.run()
 ```
+
+This is the output:
+
