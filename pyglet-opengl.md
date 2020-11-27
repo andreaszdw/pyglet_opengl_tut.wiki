@@ -1,6 +1,3 @@
-### HelloWindow
-
-`
 #!/usr/bin/env python
 
 import pyglet
@@ -45,5 +42,3 @@ class HelloWindow(pyglet.window.Window):
 if __name__ == '__main__':
     window = HelloWindow()
     pyglet.app.run()
-`
-
